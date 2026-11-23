@@ -4,7 +4,7 @@
 
 # Privacy Policy
 
-Last updated: October 24, 2026
+Last updated: November 23, 2026
 
 SnapNutrition AI ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains what information we and our service providers handle when you use our iOS application, the snapnutritionai.app website, and related services.
 
@@ -12,8 +12,10 @@ SnapNutrition AI ("we", "our", or "the app") is committed to protecting your pri
 
 SnapNutrition AI offers two ways to use the app. Your data flow differs between them, so this policy describes both:
 
-- **BYOK (Bring Your Own Key)** — the free, default option. You provide your own API key for one of four AI providers — Google Gemini, OpenAI, Anthropic, or OpenRouter — which is stored only on your device. Scan requests go directly from your device to the AI provider; we operate no backend and never see your data.
+- **BYOK (Bring Your Own Key)** — the free, default option. You provide your own API key for one of four AI providers — Google Gemini, OpenAI, Anthropic, or OpenRouter — which is stored only on your device. Scan requests go directly from your device to the AI provider; we operate no backend and never see your meals or photos.
 - **Auto Mode** — an optional auto-renewing subscription ($2.99/month or $29.99/year, billed by Apple, includes a 3-day free trial). Scan requests pass through a proxy we operate, which checks your subscription and that the request came from a genuine copy of the app, applies a fair-use daily scan limit, and forwards the request to OpenAI. We never store your food photos. We log a small pseudonymous data point per scan (see "Auto Mode Telemetry" below).
+
+In both modes, from version 2.0, the app also sends usage statistics about which features are used, never what you eat. You can turn them off; see "Usage Statistics in the App" below.
 
 ## Information We Collect
 
@@ -29,6 +31,8 @@ SnapNutrition AI does not require account registration or login.
 - In Auto Mode: a randomly generated user identifier ("appAccountToken") used by Apple StoreKit and by our proxy to verify your subscription
 
 **Stored in your personal iCloud (only if you enable iCloud sync):** the same scan history, goals, and settings, synced across your Apple devices via Apple's CloudKit. This sync is operated by Apple, not by us, and is subject to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+**Sent as usage statistics (from version 2.0, unless you turn them off):** which features of the app are used, with no food content, photos or text you type. See "Usage Statistics in the App" below.
 
 ## Apple Health
 
@@ -94,6 +98,16 @@ To manage or cancel an Auto Mode subscription, use the App Store's subscription 
 
 When you scan a packaged-food barcode, the barcode number is sent to the [Open Food Facts](https://world.openfoodfacts.org/) public database (operated by a non-profit) to retrieve product nutrition information. Only the barcode digits are transmitted — no other data. Open Food Facts has its own [privacy policy](https://world.openfoodfacts.org/privacy-policy).
 
+## Usage Statistics in the App
+
+From version 2.0, the app tells us which of its features are used, so we know what to improve. It does this through Google Analytics for Firebase, a Google service. It is on unless you turn it off.
+
+- **What is sent:** events such as a meal being logged and how (photo, photo library, text, voice, barcode, manual entry), whether its analysis completed, failed or was cancelled, where it was started (the app, a widget, Siri, the Apple Watch, Control Center or the share sheet), and which screens are opened; and a few settings in broad bands, such as whether you use Auto Mode or your own key, whether reminders are on, and your streak length as a range. Firebase adds a random app-instance identifier, the device model, iOS and app version, language, and an approximate location (country or region) that Google derives from the network address.
+- **What is never sent:** what you eat, meal names or descriptions, photos, barcodes, anything you type, your API key, your Apple Health data, your name or your email address. The app sends only a fixed list of event names and values, with no way to pass free text.
+- **No advertising and no tracking:** the app does not use the advertising identifier (IDFA), Google signals and data sharing are switched off, and this data is not combined with data from other companies' apps or websites.
+- **Retention:** Google Analytics keeps the event data for 14 months; we see it only as totals.
+- **Turning it off:** switch off *Share Usage Statistics* in Settings → Data & Sync, and the app stops sending.
+
 ## Third-Party Service Providers
 
 Depending on the mode you use, the following third parties may process your data on our behalf or directly:
@@ -105,7 +119,8 @@ Depending on the mode you use, the following third parties may process your data
 - **Cloudflare** — Auto Mode proxy and telemetry (sub-processor we operate; data subject to [Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/))
 - **Apple** — App Store subscription billing, App Attest device integrity, optional iCloud sync — [Privacy Policy](https://www.apple.com/legal/privacy/)
 - **Open Food Facts** — barcode → nutrition lookup — [Privacy Policy](https://world.openfoodfacts.org/privacy-policy)
-- **Google Analytics** — optional website analytics on this site only (not in the app) — [Google Privacy Policy](https://policies.google.com/privacy)
+- **Google (Firebase)** — Google Analytics for Firebase, the app's usage statistics (from 2.0; can be turned off in Settings) — [Google Privacy Policy](https://policies.google.com/privacy)
+- **Google Analytics** — optional website analytics on this site (the app's usage statistics are described above) — [Google Privacy Policy](https://policies.google.com/privacy)
 - **OpenAI (ChatGPT Ads measurement pixel)** — optional measurement of visits from our ads in ChatGPT, on this site only (not in the app); it runs under the same analytics choice as Google Analytics — [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/)
 - **Cloudflare Web Analytics** — cookieless, aggregate page-view counts on this site only (not in the app); it sets no cookies, stores nothing in your browser, and does not identify or track you across sites — [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/)
 
@@ -130,9 +145,9 @@ Separately from these tools, this website counts page views with Cloudflare Web 
 - We never ask for your name, email, phone number, address, or any other identifying information.
 - We do not require account creation or login.
 - We do not store your food photos or analysis results on our servers.
-- In BYOK mode, no app data ever passes through our infrastructure.
+- In BYOK mode, your meals, photos and API key never pass through our infrastructure.
 - We do not sell, rent, or trade any data to third parties for advertising or any other purpose.
-- We do not use cookies or tracking technologies in the iOS app.
+- We do not use cookies in the iOS app, and it does not track you across other companies' apps or websites.
 
 ## Data Retention and Your Control
 
@@ -144,9 +159,11 @@ All meal data is stored locally on your device and/or in your personal iCloud ac
 
 For Auto Mode: the device-verification key and your scan counter persist while your subscription is active and are purged within 90 days of cancellation. Telemetry is purged 90 days after it is created.
 
+The app's usage statistics are kept for 14 months (see "Usage Statistics in the App").
+
 ## European Users (GDPR)
 
-If you are in the European Economic Area, United Kingdom, or Switzerland, you have the following rights under the General Data Protection Regulation regarding personal data we process about you (limited to Auto Mode infrastructure data and the website measurement described above; BYOK app mode involves no processing by us):
+If you are in the European Economic Area, United Kingdom, or Switzerland, you have the following rights under the General Data Protection Regulation regarding personal data we process about you (limited to Auto Mode infrastructure data, the app's usage statistics, and the website measurement described above; in BYOK mode the usage statistics are the only processing by us):
 
 - **Right of access** — request a copy of the data we hold
 - **Right to rectification** — request correction of inaccurate data
@@ -155,7 +172,7 @@ If you are in the European Economic Area, United Kingdom, or Switzerland, you ha
 - **Right to data portability**
 - **Right to lodge a complaint** with your national data-protection authority
 
-The legal basis for Auto Mode processing is the performance of a contract (Apple StoreKit subscription) under GDPR Article 6(1)(b). The legal basis for cookieless aggregate page-view counting with Cloudflare Web Analytics is our legitimate interest in knowing how many people read this site (GDPR Article 6(1)(f)); it involves no cookies or identifiers. In the European Economic Area, the legal basis for Google Analytics and the ChatGPT Ads measurement pixel is your consent under GDPR Article 6(1)(a), which you can withdraw at any time through Cookie Settings. In the United Kingdom, the legal basis for Google Analytics is our legitimate interest in understanding how the site is used so we can improve it, and the legal basis for the measurement pixel is your consent. In Switzerland and elsewhere, both run on our legitimate interest in measuring the site and our advertising, and you can object at any time through Cookie Settings. To exercise any right above, email [privacy@snapnutritionai.app](mailto:privacy@snapnutritionai.app); include your appAccountToken (visible in the app's Settings) only when your request concerns Auto Mode — we'll respond within 30 days.
+The legal basis for Auto Mode processing is the performance of a contract (Apple StoreKit subscription) under GDPR Article 6(1)(b). The legal basis for the app's usage statistics is our legitimate interest in learning which features are used so we can improve the app (GDPR Article 6(1)(f)); you can object at any time by turning it off in Settings → Data & Sync. The legal basis for cookieless aggregate page-view counting with Cloudflare Web Analytics is our legitimate interest in knowing how many people read this site (GDPR Article 6(1)(f)); it involves no cookies or identifiers. In the European Economic Area, the legal basis for Google Analytics and the ChatGPT Ads measurement pixel is your consent under GDPR Article 6(1)(a), which you can withdraw at any time through Cookie Settings. In the United Kingdom, the legal basis for Google Analytics is our legitimate interest in understanding how the site is used so we can improve it, and the legal basis for the measurement pixel is your consent. In Switzerland and elsewhere, both run on our legitimate interest in measuring the site and our advertising, and you can object at any time through Cookie Settings. To exercise any right above, email [privacy@snapnutritionai.app](mailto:privacy@snapnutritionai.app); include your appAccountToken (visible in the app's Settings) only when your request concerns Auto Mode — we'll respond within 30 days.
 
 ## California Users (CCPA / CPRA)
 

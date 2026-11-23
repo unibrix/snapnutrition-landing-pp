@@ -41,6 +41,7 @@ Unlike calorie tracker apps that charge $5-15/month for subscriptions, SnapNutri
 - All meal data stored locally on device
 - iCloud sync through user's personal Apple account
 - Food images sent directly to user's chosen AI provider (BYOK) or via a minimal Cloudflare proxy with no photo storage (Auto Mode)
+- From app version 2.0, usage statistics (which features are used; never food, photos or typed text) through Google Analytics for Firebase, on by default and turned off in Settings → Data & Sync; no advertising identifier and no cross-app tracking
 - No advertising. On the website, Google Analytics and the ChatGPT Ads measurement pixel from OpenAI are opt-in in the EEA; in the UK, Google Analytics runs for aggregate statistics with an opt-out and the pixel is opt-in; in Switzerland and elsewhere both run with an opt-out. Cookieless aggregate page-view counting (Cloudflare Web Analytics) uses no cookies or identifiers
 
 ## Common Questions

@@ -6,7 +6,7 @@
 
 A food photo can reveal routines, location clues, dietary restrictions, and health goals. “We value privacy” is not enough—follow the data flow.
 
-Published by SnapNutrition AI · Last updated September 15, 2026
+Published by SnapNutrition AI · Last updated November 23, 2026
 
 **Short answer:** a privacy-first AI calorie tracker should minimize accounts and identifiers, explain exactly where photos are processed, keep the diary locally when possible, provide clear retention rules, avoid advertising profiles, and let users export or delete their data. AI analysis is rarely fully offline, so the important question is who receives each request and what they do with it.
 
@@ -27,7 +27,8 @@ Published by SnapNutrition AI · Last updated September 15, 2026
 | Meal diary | Stored on device; optional personal iCloud sync | Stored on device; optional personal iCloud sync |
 | Food photo or description | Sent directly to the AI provider selected by the user | Passes through a minimal Cloudflare proxy and is forwarded to OpenAI |
 | Photo storage by SnapNutrition | None; SnapNutrition has no backend in the request path | None; the proxy handles the request in memory |
-| Operational data | No SnapNutrition scan telemetry | Limited pseudonymous telemetry for rate limiting, abuse prevention, and service health |
+| Operational data | No SnapNutrition server telemetry | Limited pseudonymous telemetry for rate limiting, abuse prevention, and service health |
+| App usage statistics (from 2.0) | Which features are used, via Google Analytics for Firebase; no food, photos or typed text; can be turned off in Settings | Which features are used, via Google Analytics for Firebase; no food, photos or typed text; can be turned off in Settings |
 | Export | JSON or CSV | JSON or CSV |
 
 ## Why BYOK changes the privacy model
