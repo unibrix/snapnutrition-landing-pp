@@ -17,10 +17,12 @@ SnapNutrition AI (snapnutritionai.app, App Store id6757797704, developer Unibrix
 - **Voice Input**: Speak what you ate for hands-free calorie tracking
 - **Text Input**: Type food descriptions for AI-powered calorie estimates
 - **Macro Tracking**: Track protein, carbs, and fat alongside calories
-- **Daily Goals**: A daily calorie target, with protein, carb and fat goals derived from it and shown as rings beside your calories
-- **Statistics Dashboard**: Weekly, monthly and all-time charts with a goal line, a 7-day average, and how many logged days landed within goal
+- **Daily Goals**: A daily calorie target, with protein, carb and fat goals derived from it and shown beside your calories
+- **Today Screen**: From version 2.0, the main screen shows calories logged and left of the goal, protein, carbs and fat, a strip of recent days, and the logging buttons
+- **Streaks and Coins**: From version 2.0, a streak for the days you log, coins for milestones, rest days that keep the streak when you miss a day, and optional evening reminders
+- **Statistics**: Trends over 30 days, 90 days, a year, or all time, and a month calendar in goal colors with daily bars, a goal line, a 7-day average, and how many days landed within goal
 - **Apple Watch App**: Voice logging, daily calorie summary, macro rings, and complications
-- **Home & Lock Screen Widgets**: Calorie goal progress on Home Screen, Lock Screen, and Control Center quick actions
+- **Home & Lock Screen Widgets**: Calorie goal progress on Home Screen, Lock Screen, and Control Center quick actions, plus a Streak widget
 - **iCloud Sync**: Optional and off by default; when enabled, data syncs across your Apple devices through your own iCloud account
 - **Manual Entry**: Log a meal by hand with no AI call, fully offline
 - **Share Extension**: Share a food photo into the app from any other app

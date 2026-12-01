@@ -39,37 +39,37 @@ Every scan comes back as components you can correct. Meals group into days with 
    Meals grouped by day with the day's total. Favourites log again in one tap, manual entries can be backdated, and the whole diary exports as JSON or CSV.
 3. ### Every day since
 
-   Calorie and macro rings, a goal line on the chart, a 7-day average, and how many logged days landed within goal.
+   A goal line on the daily bars, a 7-day average, how many logged days landed within goal, and the month as a calendar in your goal colors.
 
-![Meal detail: ramen with egg, 357 kcal, with each component's weight and macros](https://snapnutritionai.app/images/screen-result.webp?v=2)![Food diary: meals grouped by day with a calorie total for each day](https://snapnutritionai.app/images/screen-history.webp?v=2)![Statistics: calorie and macro rings, a daily chart with the goal line, days within goal and the daily average](https://snapnutritionai.app/images/screen-stats.webp?v=2)
+![Meal detail: ramen with egg, 357 kcal, with each component's weight and macros](https://snapnutritionai.app/images/screen-result.webp?v=2)![Food diary: meals grouped by day with a calorie total for each day](https://snapnutritionai.app/images/screen-history.webp?v=3)![Statistics: days within goal, the daily average, daily bars with the goal line, and the month as a calendar in goal colors](https://snapnutritionai.app/images/screen-stats.webp?v=3)
 
 ## The app, screen by screen
 
 The six iPhone screens, as they appear on the App Store. The same diary runs on iPad, and the Apple Watch app logs by voice and shows the day's rings on your wrist.
 
-![SnapNutrition AI home screen with scan, photo, barcode, voice, text, and manual entry](https://snapnutritionai.app/images/screenshot-1.webp?v=5)
-
-Six ways to log, right on the home screen.
-
-![Camera view pointed at a bowl of ramen](https://snapnutritionai.app/images/screenshot-2.webp?v=5)
+![Camera view pointed at a salmon poke bowl](https://snapnutritionai.app/images/screenshot-1.webp?v=6)
 
 Point the camera at the plate.
 
-![Food diary with meals grouped by day and a daily calorie total](https://snapnutritionai.app/images/screenshot-3.webp?v=5)
+![Meal detail: salmon poke bowl, 643 kcal, with each food's weight, calories, and macros](https://snapnutritionai.app/images/screenshot-2.webp?v=6)
 
-The diary, day by day.
+The AI names every food on the plate.
 
-![Statistics with calorie and macro rings, a goal line, and days within goal](https://snapnutritionai.app/images/screenshot-4.webp?v=5)
+![Portion editor open on a food, set to 100 g](https://snapnutritionai.app/images/screenshot-3.webp?v=6)
 
-Rings and a goal line.
+Change a portion and the totals follow.
 
-![Meal detail: editable portions for every component](https://snapnutritionai.app/images/screenshot-5.webp?v=5)
+![Today screen: 1,271 kcal logged, 729 left of 2,000, with protein, carbs, fat, recent days, and the logging buttons](https://snapnutritionai.app/images/screenshot-4.webp?v=6)
 
-Every component editable.
+Your day at a glance.
 
-![Home Screen widgets for calorie progress and one-tap logging](https://snapnutritionai.app/images/screenshot-6.webp?v=5)
+![Statistics: the month as a calendar in goal colors, above daily bars with the goal line](https://snapnutritionai.app/images/screenshot-5.webp?v=6)
 
-Widgets for one-tap logging.
+Your month in one calendar.
+
+![Home Screen widgets showing today's calories and macros and a 53-day streak](https://snapnutritionai.app/images/screenshot-6.webp?v=6)
+
+Widgets for today and your streak.
 
 On Apple Watch: say what you ate, see the day's rings, add a complication to the watch face.
 
