@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f9f5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b1f16" media="(prefers-color-scheme: dark)">
+    <title>Gemini Calorie Tracker for iPhone: Use Your Own API Key</title>
+    <meta name="description" content="Use Google Gemini as a calorie tracker on iPhone: create an API key in Google AI Studio, add it to SnapNutrition AI, and see what Google's Free Tier covers.">
+    <meta name="robots" content="index, follow">
+    <link rel="preload" href="fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="themes/forest.css?v=1">
+    <link rel="stylesheet" href="styles.css?v=9">
+    <script>try{document.documentElement.dataset.theme=localStorage.getItem('snapnutrition_theme')||'system'}catch(e){document.documentElement.dataset.theme='system'}</script>
+    <link rel="canonical" href="https://snapnutritionai.app/gemini-calorie-tracker.html">
+    <link rel="alternate" type="text/markdown" href="https://snapnutritionai.app/gemini-calorie-tracker.html.md" title="Markdown version for AI agents">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Gemini Calorie Tracker for iPhone: Use Your Own API Key">
+    <meta property="og:description" content="Create a Gemini API key in Google AI Studio, add it to SnapNutrition AI, and see what Google's Free Tier covers.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://snapnutritionai.app/gemini-calorie-tracker.html">
+    <meta property="og:image" content="https://snapnutritionai.app/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="SnapNutrition AI">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gemini Calorie Tracker for iPhone">
+    <meta name="twitter:description" content="Set up your own Gemini API key for photo calorie tracking: steps, cost, data use, and limits.">
+    <meta name="twitter:image" content="https://snapnutritionai.app/images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png?v=3">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=3">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://snapnutritionai.app/#organization",
+                "name": "SnapNutrition AI",
+                "url": "https://snapnutritionai.app",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://snapnutritionai.app/images/logo.webp",
+                    "width": 512,
+                    "height": 512
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://snapnutritionai.app/#website",
+                "url": "https://snapnutritionai.app",
+                "name": "SnapNutrition AI",
+                "publisher": {
+                    "@id": "https://snapnutritionai.app/#organization"
+                }
+            },
+            {
+                "@type": "Article",
+                "@id": "https://snapnutritionai.app/gemini-calorie-tracker.html#article",
+                "headline": "Gemini Calorie Tracker for iPhone: Use Your Own API Key",
+                "description": "How to create a Google Gemini API key in Google AI Studio and use it for photo calorie tracking in SnapNutrition AI, with Google's Free Tier terms, data use, and limits.",
+                "url": "https://snapnutritionai.app/gemini-calorie-tracker.html",
+                "inLanguage": "en",
+                "datePublished": "2026-12-01",
+                "dateModified": "2026-12-01",
+                "author": {
+                    "@id": "https://snapnutritionai.app/#organization"
+                },
+                "publisher": {
+                    "@id": "https://snapnutritionai.app/#organization"
+                },
+                "image": "https://snapnutritionai.app/images/og-image.jpg",
+                "isPartOf": {
+                    "@id": "https://snapnutritionai.app/#website"
+                },
+                "about": {
+                    "@id": "https://snapnutritionai.app/#app"
+                },
+                "mainEntityOfPage": "https://snapnutritionai.app/gemini-calorie-tracker.html"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://snapnutritionai.app/gemini-calorie-tracker.html#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://snapnutritionai.app/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Gemini Calorie Tracker",
+                        "item": "https://snapnutritionai.app/gemini-calorie-tracker.html"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://snapnutritionai.app/gemini-calorie-tracker.html#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Can I use Google Gemini as a calorie tracker?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, with an app around it. Gemini reads the food photo and returns an estimate; SnapNutrition AI supplies the camera, the diary, goals, widgets, and the Apple Watch app. With your own Gemini API key in the app, each scan goes from your iPhone to Google and comes back as calories, protein, carbs, and fat. Google writes its API terms for developers, so read them before you rely on the key."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Is a Gemini API key free?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Google's pricing page lists a Free Tier for Gemini 3.5 Flash-Lite, the model SnapNutrition AI requests, with input and output marked free of charge (checked December 1, 2026). Google sets the rate limits, shows them in Google AI Studio, and can change the tier."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Do I need a credit card or a Google Cloud account?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Google's billing page says new accounts begin on the Free Tier, and a payment method is part of upgrading to the Paid Tier. New users do not set up Google Cloud themselves: Google AI Studio creates a default Google Cloud project and an API key when you accept its terms. You need a Google account and must be 18 or older."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Does Google see my food photos?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. The photo or meal description is sent to Google for analysis, and SnapNutrition AI never receives it. On the Free Tier, Google's pricing page says content is used to improve its products, and its terms say human reviewers may read it. In the European Economic Area, Switzerland, and the United Kingdom, Google applies its Paid Services data terms to the unpaid quota as well."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Which Gemini model does SnapNutrition AI use?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Gemini 3.5 Flash-Lite (model ID gemini-3.5-flash-lite), as of app version 2.0. It is the model whose Free Tier row is quoted in this guide."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What happens when I reach Gemini's free limit?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "AI scans fail until the quota resets; Google says requests-per-day quotas reset at midnight Pacific time. Barcode scanning and manual entry keep working because they do not use AI. You can also switch to another provider's key or to optional Auto Mode."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="/">SnapNutrition AI</a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="/#features">Features</a>
+            <a href="/#how">How it works</a>
+            <a href="/#pricing">Pricing</a>
+            <a href="/#compare">Compare</a>
+            <a href="byok-calorie-tracker.html">BYOK</a>
+            <a class="nav-cta" href="https://apps.apple.com/us/app/snapnutrition-ai/id6757797704">Get the app</a>
+        </nav>
+        <div class="theme-toggle">
+        <fieldset class="theme-toggle-group">
+            <legend class="visually-hidden">Theme</legend>
+            <label class="theme-option">
+                <input type="radio" name="theme" data-theme-value="light">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                <span class="visually-hidden">Light theme</span>
+            </label>
+            <label class="theme-option">
+                <input type="radio" name="theme" data-theme-value="dark">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <span class="visually-hidden">Dark theme</span>
+            </label>
+            <label class="theme-option">
+                <input type="radio" name="theme" data-theme-value="system">
+                <svg aria-hidden="true" class="icon-desktop" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>
+                <svg aria-hidden="true" class="icon-mobile" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                <span class="visually-hidden">System theme</span>
+            </label>
+        </fieldset>
+    </div>
+    </div>
+</header>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Analytics preferences" aria-hidden="true" style="display: none;">
+        <div class="cookie-content">
+            <p id="cookie-message">We use cookies for analytics and to measure our ads</p>
+            <div class="cookie-buttons">
+                <button type="button" id="cookie-accept" class="cookie-btn accept">Accept</button>
+                <button type="button" id="cookie-reject" class="cookie-btn reject">Reject</button>
+            </div>
+        </div>
+    </div>
+
+    <main id="main" class="article-page">
+
+        <a href="/" class="back-link">Back to home</a>
+    <h1>Gemini Calorie Tracker for iPhone: Set Up Your Own API Key</h1>
+        <p class="subtitle">Create a Gemini API key in Google AI Studio, add it to SnapNutrition AI, and log meals by photo. What it costs, what Google does with the photos, and where the limits are.</p>
+        <p class="last-updated">Last updated: December 1, 2026</p>
+
+        <div class="answer-box">
+            <p><strong>Short answer:</strong> SnapNutrition AI, the iPhone app made by Unibrix, can run its food analysis on your own Google Gemini API key. You create the key in Google AI Studio, paste it into the app under Settings, and every scan goes from your iPhone straight to Google. Google's pricing page lists a Free Tier for the model the app uses, Gemini 3.5 Flash-Lite, with input and output "Free of charge" (checked December 1, 2026). Google sets the limits and can change them.</p>
+        </div>
+
+        <h2>What you need</h2>
+        <ul>
+            <li>An iPhone or iPad with <a href="https://apps.apple.com/us/app/snapnutrition-ai/id6757797704">SnapNutrition AI</a> installed.</li>
+            <li>A Google account. Google's terms say: "You must be 18 years of age or older to use the APIs."</li>
+            <li>About five minutes. Google's billing page says "New accounts begin on the Free Tier"; a payment method is part of upgrading to the Paid Tier.</li>
+        </ul>
+
+        <h2>Step 1: Create a Gemini API key in Google AI Studio</h2>
+        <ol>
+            <li>Open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> and sign in with your Google account.</li>
+            <li>Accept the terms. For new users, Google says AI Studio "automatically creates a default Google Cloud project and API key after you accept the Terms of Service."</li>
+            <li>If no key is listed, click <strong>Create API key</strong>. If you already have a Google Cloud account, AI Studio does not create a default project: import one of yours first with <strong>Import projects</strong>.</li>
+            <li>Copy the key. Treat it like a password: anyone who has it can use your quota.</li>
+        </ol>
+
+        <h2>Step 2: Add the key to SnapNutrition AI</h2>
+        <ol>
+            <li>In the app, open <strong>Settings</strong>, then <strong>AI Configuration</strong>.</li>
+            <li>Under AI Service Mode, choose <strong>Own Key</strong>, then tap <strong>Set Up API Key</strong>.</li>
+            <li>Set <strong>Provider</strong> to Google Gemini.</li>
+            <li>Paste the key into the <strong>API Key</strong> field and tap <strong>Continue</strong>. The app checks the key with Google before saving it, then stores it in the iOS Keychain on your device.</li>
+        </ol>
+        <p>The same choice is offered when you first open the app, so a new install can go straight to the key.</p>
+
+        <h2>Step 3: Log a meal</h2>
+        <p>Take a photo of your plate, pick one from your library, or describe the meal by voice or text. The estimate comes back as calories, protein, carbs, and fat, and you can edit portions and ingredients before saving. Barcode scanning and manual entry work without any AI request.</p>
+
+        <h2>What does a Gemini key cost?</h2>
+        <p>On December 1, 2026, Google's <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Gemini API pricing page</a> listed two tiers for Gemini 3.5 Flash-Lite. On the Free Tier, input and output are both "Free of charge". On the Paid Tier they are billed per million tokens ($0.30 for input, $2.50 for output).</p>
+        <p>The Free Tier has rate limits, and Google no longer prints fixed numbers for them: "Rate limits depend on a variety of factors (such as your usage tier) and can be viewed in Google AI Studio." Open Google AI Studio to see yours. Requests-per-day quotas "reset at midnight Pacific time."</p>
+        <p>SnapNutrition AI does not charge for scans made with your own key. Its one paid option, Auto Mode, is $2.99 a month or $29.99 a year after a 3-day free trial, for people who would rather not manage a key.</p>
+
+        <h2>What Google does with your food photos</h2>
+        <ul>
+            <li>The photo or meal description travels from your iPhone to Google. SnapNutrition AI operates no server in this path and never receives it.</li>
+            <li>On the Free Tier, Google's pricing page says "Content used to improve our products," and its terms add that "human reviewers may read, annotate, and process your API input and output."</li>
+            <li>On the Paid Tier, Google's pricing page says content is not used to improve its products.</li>
+            <li>In the European Economic Area, Switzerland, and the United Kingdom, Google's terms apply the Paid Services data terms to all services, "including Google AI Studio and unpaid quota in the Gemini API."</li>
+        </ul>
+        <p>If human review matters to you, keep people and documents out of the frame, use the Paid Tier, or pick a different provider. Our <a href="privacy-first-ai-calorie-tracker.html">privacy-first guide</a> follows the whole path of a food photo.</p>
+
+        <h2>Limits worth knowing</h2>
+        <ul>
+            <li><strong>The agreement is between you and Google.</strong> Google writes its API terms for developers: use is "for developers building with Google AI models for professional or business purposes, not for consumer use." The key and the account are yours, so read the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a> before you rely on it.</li>
+            <li><strong>The Free Tier can change.</strong> It is Google's commercial decision. Its terms say pricing changes take effect "30 days after they are posted."</li>
+            <li><strong>Unused keys can stop working.</strong> Google says: "Starting May 7, 2026, the Gemini API blocks unrestricted API keys that have been dormant for an extended period." If an old key is rejected, create a new one.</li>
+            <li><strong>A photo estimate is an estimate.</strong> See <a href="ai-calorie-counter-accuracy.html">how accurate AI calorie counters are</a> and how to correct a result.</li>
+        </ul>
+
+        <h2>If the key does not work</h2>
+        <ul>
+            <li><strong>The app says the key is invalid.</strong> Copy the whole key again from AI Studio. If it was created long ago, create a new one there.</li>
+            <li><strong>The app says the key belongs to another provider.</strong> Check that Provider is set to Google Gemini.</li>
+            <li><strong>Scans stop partway through the day.</strong> You have probably reached a rate limit. Check your limits in AI Studio; daily quotas reset at midnight Pacific time.</li>
+        </ul>
+
+        <h2>Other providers</h2>
+        <p>Gemini is one of four providers the app accepts, with OpenAI, Anthropic, and OpenRouter. Each key is kept in its own Keychain slot, so you can switch without losing the others. The <a href="byok-calorie-tracker.html">BYOK guide</a> covers costs and tradeoffs across all four.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>Can I use Google Gemini as a calorie tracker?</summary>
+                <p>Yes, with an app around it. Gemini reads the food photo and returns an estimate; SnapNutrition AI supplies the camera, the diary, goals, widgets, and the Apple Watch app. With your own Gemini API key in the app, each scan goes from your iPhone to Google and comes back as calories, protein, carbs, and fat. Google writes its API terms for developers, so read them before you rely on the key.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Is a Gemini API key free?</summary>
+                <p>Google's pricing page lists a Free Tier for Gemini 3.5 Flash-Lite, the model SnapNutrition AI requests, with input and output marked free of charge (checked December 1, 2026). Google sets the rate limits, shows them in Google AI Studio, and can change the tier.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Do I need a credit card or a Google Cloud account?</summary>
+                <p>Google's billing page says new accounts begin on the Free Tier, and a payment method is part of upgrading to the Paid Tier. New users do not set up Google Cloud themselves: Google AI Studio creates a default Google Cloud project and an API key when you accept its terms. You need a Google account and must be 18 or older.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Does Google see my food photos?</summary>
+                <p>Yes. The photo or meal description is sent to Google for analysis, and SnapNutrition AI never receives it. On the Free Tier, Google's pricing page says content is used to improve its products, and its terms say human reviewers may read it. In the European Economic Area, Switzerland, and the United Kingdom, Google applies its Paid Services data terms to the unpaid quota as well.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Which Gemini model does SnapNutrition AI use?</summary>
+                <p>Gemini 3.5 Flash-Lite (model ID gemini-3.5-flash-lite), as of app version 2.0. It is the model whose Free Tier row is quoted in this guide.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What happens when I reach Gemini's free limit?</summary>
+                <p>AI scans fail until the quota resets; Google says requests-per-day quotas reset at midnight Pacific time. Barcode scanning and manual entry keep working because they do not use AI. You can also switch to another provider's key or to optional Auto Mode.</p>
+            </details>
+        </div>
+
+        <h2>Sources</h2>
+        <ul class="source-list">
+            <li><a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener">Google: using Gemini API keys</a></li>
+            <li><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Google: Gemini API pricing, Free Tier and Paid Tier</a></li>
+            <li><a href="https://ai.google.dev/gemini-api/docs/rate-limits" target="_blank" rel="noopener">Google: Gemini API rate limits</a></li>
+            <li><a href="https://ai.google.dev/gemini-api/docs/billing" target="_blank" rel="noopener">Google: Gemini API billing</a></li>
+            <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google: Gemini API Additional Terms of Service</a></li>
+            <li><a href="privacy.html">SnapNutrition AI data-flow and retention details</a></li>
+        </ul>
+
+        <div class="cta-block">
+            <p>Have a Gemini key ready? Download SnapNutrition AI and add it in Settings.</p>
+            <a href="https://apps.apple.com/us/app/snapnutrition-ai/id6757797704" class="app-store-badge" aria-label="Download SnapNutrition AI on the App Store">
+                <img src="images/download-on-the-app-store.svg?v=2" alt="Download SnapNutrition AI on the App Store" width="156" height="52">
+            </a>
+        </div>
+
+        <h2>Related reading</h2>
+        <ul>
+            <li><a href="byok-calorie-tracker.html">What BYOK means in a calorie tracker</a></li>
+            <li><a href="privacy-first-ai-calorie-tracker.html">What makes an AI calorie tracker privacy-first?</a></li>
+            <li><a href="ai-calorie-counter-accuracy.html">How accurate are AI calorie counters?</a></li>
+            <li><a href="best-free-ai-calorie-tracker-apps-2026.html">Best free AI calorie tracker apps in 2026</a></li>
+            <li><a href="/">SnapNutrition AI homepage</a></li>
+        </ul>
+
+        <p class="note-box">Google's terms, prices, and limits are Google's and can change; this guide records what its pages said on December 1, 2026. SnapNutrition AI is made by Unibrix and is not affiliated with Google. It is for general food logging and wellness support, not medical advice.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-grid">
+        <div class="footer-about">
+            <p class="footer-heading">SnapNutrition AI</p>
+            <p>An AI calorie tracker for iPhone, iPad, and Apple Watch, made by Unibrix. No mandatory subscription and no SnapNutrition account. Not affiliated with other apps or websites that use a similar name.</p>
+            <a href="https://apps.apple.com/us/app/snapnutrition-ai/id6757797704">Download on the App Store</a>
+        </div>
+        <nav aria-label="Compare">
+            <p class="footer-heading">Compare</p>
+            <ul>
+                <li><a href="best-free-ai-calorie-tracker-apps-2026.html">Best free AI calorie trackers 2026</a></li>
+                <li><a href="myfitnesspal-alternative.html">MyFitnessPal alternative</a></li>
+                <li><a href="myfitnesspal-vs-lose-it.html">MyFitnessPal vs Lose It</a></li>
+                <li><a href="cal-ai-alternative.html">Cal AI alternative</a></li>
+                <li><a href="snapcalorie-alternative.html">SnapCalorie alternative</a></li>
+            </ul>
+        </nav>
+        <nav aria-label="Guides">
+            <p class="footer-heading">Guides</p>
+            <ul>
+                <li><a href="byok-calorie-tracker.html">BYOK calorie tracker</a></li>
+                <li><a href="gemini-calorie-tracker.html">Gemini calorie tracker setup</a></li>
+                <li><a href="ai-calorie-counter-accuracy.html">AI calorie counter accuracy</a></li>
+                <li><a href="calorie-deficit-tracking.html">Calorie deficit tracking</a></li>
+                <li><a href="1200-calories-a-day.html">1,200 calories a day</a></li>
+                <li><a href="10000-steps-calories.html">10,000 steps and calories</a></li>
+                <li><a href="privacy-first-ai-calorie-tracker.html">Privacy-first AI tracking</a></li>
+            </ul>
+        </nav>
+        <nav aria-label="Company">
+            <p class="footer-heading">Company</p>
+            <ul>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="#" id="cookie-settings">Cookie Settings</a></li>
+                <li><a href="mailto:support@snapnutritionai.app">support@snapnutritionai.app</a></li>
+                <li><a href="https://unibrix.com" target="_blank" rel="noopener">Unibrix</a></li>
+            </ul>
+        </nav>
+    </div>
+    <p class="copyright">&copy; <span id="year"></span> SnapNutrition AI. All rights reserved.</p>
+</footer>
+
+    <script src="site.js?v=12"></script>
+</body>
+</html>

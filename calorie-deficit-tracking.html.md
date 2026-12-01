@@ -6,7 +6,7 @@
 
 A food log measures what you wrote down. It never measures what you burned — so the useful question is not whether the number is true, but whether it is moving.
 
-Published by SnapNutrition AI · Last updated October 2, 2026
+Published by SnapNutrition AI · Last updated December 1, 2026
 
 **Short answer:** no calorie tracker can prove you are in a deficit. None of them measure energy expenditure, and a photo estimate of a meal carries 10–30% error on its own. What a log *can* show is change, because your personal estimating bias stays roughly constant from week to week: a rolling average that falls is real movement even while the absolute number stays uncertain. Read the average, the goal line, and how many logged days landed within goal — never yesterday's total.
 
@@ -71,7 +71,7 @@ The app does not send an alert about this and does not draw a conclusion from it
 
 A goal line is only as good as the goal. SnapNutrition AI works yours out with the Mifflin-St Jeor equation: an estimated resting expenditure from sex, age, height and weight, multiplied by an activity level to give a daily expenditure estimate, then adjusted by a percentage you choose — up to 30% in either direction, with 0% meaning maintain. It is a percentage of your own estimate rather than a flat number, and every part of it is editable; there is a “Set your own goal” option for people who already know their number.
 
-You can type the profile in, or import it from Apple Health. That import is read-only — sex, date of birth, height and body mass come in, and the app never writes anything back to Health.
+You can type the profile in, or import it from Apple Health. The import reads four values: sex, date of birth, height and body mass.
 
 Protein, carb and fat goals are derived from that calorie target and your profile, and shown as rings beside calories, on the phone and on the Apple Watch. The app deliberately does not assert a macro split, because a split is a dietary opinion; in its own words, the goals are “calculated from your weight, activity level and daily target. Protein rises with body weight and while losing weight; carbs take whatever energy is left.” The percentages are an output of that, not a recommendation.
 

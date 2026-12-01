@@ -6,7 +6,7 @@
 
 Both apps scan your meal from a photo. The difference is what happens when the trial ends.
 
-Last updated: September 15, 2026 · Pricing verified August 2026
+Last updated: December 1, 2026 · Pricing verified August 2026
 
 **Short answer:** SnapNutrition AI is a Cal AI alternative for iPhone users who want photo calorie tracking without a mandatory app subscription. Cal AI's App Store listing says food-scanning results require a subscription; SnapNutrition AI instead supports BYOK provider keys and offers optional Auto Mode.
 
@@ -44,9 +44,9 @@ Cal AI details checked August 2026 from its public App Store listing, privacy no
 
 A subscription tracker has to charge you more than its AI costs, because that margin is the business. BYOK removes the middle step: the app talks to the AI provider using a key that belongs to you, and you are billed by the provider at their rates. A food photo scan costs roughly $0.01–0.03 of API usage, so three meals a day lands around $1–3 per month.
 
-The part that surprises people is that it can be **zero**. Google Gemini and OpenRouter both publish a free API tier. You create a key, paste it in, and scan without ever entering payment details anywhere. Free tiers are limited by rate — requests per minute and per day — rather than by a bill, and logging a handful of meals a day is nowhere near those ceilings. SnapNutrition AI marks which providers currently have a free tier while you are choosing, so you don't have to research it first.
+The part that surprises people is that it can be **zero**. Google Gemini and OpenRouter both publish a free API tier. You create a key, paste it in, and scan without ever entering payment details anywhere. Free tiers are limited by rate (requests per minute and per day) rather than by a bill. Our [Gemini setup guide](https://snapnutritionai.app/gemini-calorie-tracker.html.md) walks through creating a key.
 
-Two honest caveats. Free tiers are a commercial decision the providers can change, and Google's free Gemini tier in particular allows human review of prompts to improve their products — if that matters for photos of your food, use a paid tier or a different provider. The full picture is in our [BYOK guide](https://snapnutritionai.app/byok-calorie-tracker.html.md).
+Two honest caveats. Free tiers are a commercial decision the providers can change, and outside the European Economic Area, Switzerland, and the United Kingdom, Google's free Gemini tier uses content to improve its products and allows human reviewers to read it. If that matters for photos of your food, use a paid tier or a different provider. The full picture is in our [BYOK guide](https://snapnutritionai.app/byok-calorie-tracker.html.md).
 
 ## What you get beyond the photo scan
 

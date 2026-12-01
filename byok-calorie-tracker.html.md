@@ -6,7 +6,7 @@
 
 What "Bring Your Own Key" means in a calorie tracker, what it actually costs, and the honest tradeoffs.
 
-Last updated: September 15, 2026
+Last updated: December 1, 2026
 
 **Short answer:** a BYOK calorie tracker lets an iPhone user connect a personal AI API key instead of paying a mandatory app subscription. SnapNutrition AI supports Gemini, OpenAI, Anthropic, and OpenRouter. The provider may offer a free tier or charge for usage; optional Auto Mode is available for people who prefer not to manage a key.
 
@@ -22,7 +22,7 @@ A photo food scan typically costs about **$0.01–0.03 in API usage**, depending
 
 OpenAI and Anthropic use prepaid credits for personal accounts, so a small $5 top-up usually lasts months. If you stop tracking for a while, you pay nothing — there is no subscription quietly renewing in the background.
 
-**And it can be genuinely free.** Google Gemini and OpenRouter both offer a free API tier. Create a key, paste it in, and scan without ever entering payment details. Free tiers come with rate limits — a cap on requests per minute and per day — which is why they suit food logging so well: three or four meals a day is nowhere near the ceiling. SnapNutrition AI marks which providers have a free tier while you're picking one, so you don't need to research it first.
+**And it can be genuinely free.** Google Gemini and OpenRouter both offer a free API tier (Gemini's checked December 1, 2026, OpenRouter's in August 2026). Create a key, paste it in, and scan without ever entering payment details. Free tiers come with rate limits, a cap on requests per minute and per day. Google no longer publishes fixed numbers for Gemini and shows your limits in Google AI Studio instead. A few scans a day is light use, but check your own limits there. Our [Gemini setup guide](https://snapnutritionai.app/gemini-calorie-tracker.html.md) walks through creating a key and adding it to the app.
 
 One honest caveat: API prices and free-tier limits are set by the providers and can change. The pennies-per-scan range above reflects mainstream vision models in mid-2026, and free tiers are a commercial decision the providers can revise.
 
@@ -32,9 +32,9 @@ BYOK is not just about cost. Because your key lives on your device and requests 
 
 - No SnapNutrition account or registration — the API provider may require its own account
 - Your API key is stored only in the iOS Keychain, with hardware-level encryption
-- Food photos and descriptions go from your device to whichever provider you configured — we operate no backend and never see your data
+- Food photos and descriptions go from your device to whichever provider you configured — we operate no backend and never see your meals or photos
 - Meal history stays on your device, with optional sync through your personal iCloud, and exports to JSON or CSV whenever you want it
-- OpenAI and Anthropic both state that API data is not used for model training by default. Free tiers can differ here — Google's free Gemini tier is the notable exception, where prompts may be reviewed to improve their products. If that matters to you, use a paid tier or a different provider.
+- OpenAI and Anthropic both state that API data is not used for model training by default. Free tiers can differ here: on Google's free Gemini tier, Google says content is used to improve its products and may be read by human reviewers, except in the European Economic Area, Switzerland, and the United Kingdom, where it applies its Paid Services data terms to unpaid use as well. If that matters to you, use a paid tier or a different provider.
 
 Note that this applies to *BYOK mode*. SnapNutrition AI's optional Auto Mode routes requests through a minimal Cloudflare proxy (needed to verify your subscription); food photos are forwarded to OpenAI and never stored. The [Privacy Policy](https://snapnutritionai.app/privacy.html.md) describes both flows in detail.
 
@@ -73,7 +73,7 @@ Four providers: Google Gemini (aistudio.google.com), OpenAI (platform.openai.com
 
 ### Can a BYOK calorie tracker be completely free?
 
-Yes. On Google Gemini's or OpenRouter's free API tier you pay nothing — no subscription to the app, no payment details with the provider. The limit is a rate cap (requests per minute and per day) rather than a bill, and normal food logging of three or four meals a day sits well inside it. Free tiers are the providers' commercial decision and can change, but as of August 2026 both offer one.
+Yes. On Google Gemini's or OpenRouter's free API tier you pay nothing — no subscription to the app, no payment details with the provider. The limit is a rate cap (requests per minute and per day) rather than a bill, and a few scans a day is light use. Free tiers are the providers' commercial decision and can change. Google's pricing page listed a Gemini Free Tier on December 1, 2026; OpenRouter's free tier was last checked in August 2026.
 
 ### How much does BYOK cost per day?
 
@@ -101,6 +101,7 @@ Ready to use your own Gemini, OpenAI, Anthropic, or OpenRouter key? Download Sna
 
 ## Related reading
 
+- [Gemini calorie tracker for iPhone: set up your own API key](https://snapnutritionai.app/gemini-calorie-tracker.html.md)
 - [How accurate are AI calorie counters?](https://snapnutritionai.app/ai-calorie-counter-accuracy.html.md)
 - [MyFitnessPal alternative for iPhone: honest comparison](https://snapnutritionai.app/myfitnesspal-alternative.html.md)
 - [Cal AI alternative: the same photo scanning without a subscription](https://snapnutritionai.app/cal-ai-alternative.html.md)

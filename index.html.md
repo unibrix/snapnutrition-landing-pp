@@ -110,7 +110,7 @@ Widgets
 
 $0to SnapNutrition, ever
 
-Create a key at Google Gemini, OpenAI, Anthropic, or OpenRouter and paste it in once. Gemini and OpenRouter offer free tiers that cover normal daily logging, so scanning can cost nothing. Paid providers bill a few cents per scan, typically $1 to $3 a month for three meals a day.
+Create a key at Google Gemini, OpenAI, Anthropic, or OpenRouter and paste it in once. Gemini and OpenRouter offer free tiers, so scanning can cost nothing. Paid providers bill a few cents per scan, typically $1 to $3 a month for three meals a day.
 
 - Your key stays in the iOS Keychain
 - Requests go straight from your phone to the provider
@@ -192,7 +192,7 @@ Yes. Your meal data stays on your device, and syncs through your own iCloud only
 
 ### What API key do I need?
 
-Any of four: Google Gemini, OpenAI, Anthropic (Claude), or OpenRouter. Gemini is the easiest starting point because it has a free tier — create a key at aistudio.google.com, paste it in, and you can scan without paying anyone. OpenRouter also has a free tier. The app marks which providers are free while you're choosing, so you don't have to research it first.
+Any of four: Google Gemini, OpenAI, Anthropic (Claude), or OpenRouter. Gemini is the easiest starting point because it has a free tier — create a key at aistudio.google.com, paste it in, and you can scan without paying anyone. OpenRouter also has a free tier. Our [Gemini setup guide](https://snapnutritionai.app/gemini-calorie-tracker.html.md) shows the steps.
 
 ### What is BYOK (Bring Your Own Key)?
 
@@ -240,6 +240,11 @@ What you burn is an estimate too, so a small deficit on paper can be no deficit 
 
 Longer reads on cost, accuracy, and privacy, with sources.
 
+- [How do I use Gemini as a calorie tracker?](https://snapnutritionai.app/gemini-calorie-tracker.html.md)
+
+  Create a key in Google AI Studio, add it to the app, and see what Google's Free Tier covers and what Google does with your photos.
+
+  December 2026
 - [Is MyFitnessPal or Lose It better?](https://snapnutritionai.app/myfitnesspal-vs-lose-it.html.md)
 
   What the free tiers cover, what Premium costs, where the barcode scanner went, and what "number one" means.

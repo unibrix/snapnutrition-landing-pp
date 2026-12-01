@@ -6,7 +6,7 @@
 
 “Free” can mean a free download, three scans a day, a free API tier, or no photo scanning at all. Here is the practical difference.
 
-Published by SnapNutrition AI · Last updated September 27, 2026 · Competitor details verified August 2026, SnapCalorie FAQ re-checked September 27, 2026
+Published by SnapNutrition AI · Last updated December 1, 2026 · Competitor details verified August 2026, except SnapCalorie's FAQ and App Store prices, checked December 1, 2026
 
 **Short answer:** two of the four are genuinely usable for free. SnapNutrition AI is free with your own AI key and sets no scan cap of its own. SnapCalorie is free for up to three AI logs per day. Cal AI and MyFitnessPal keep photo scanning behind a paid plan. If you want free AI photo logging without a mandatory app subscription, SnapNutrition AI is the strongest fit. If three scans a day are enough and you would rather not set up a key, SnapCalorie is.
 
@@ -26,7 +26,7 @@ This guide is published by the team behind SnapNutrition AI, so it is not an ind
 | App | Free photo scans | Beyond free |
 | --- | --- | --- |
 | SnapNutrition AI | No cap from the app when you use your own key. Only your provider's limits apply, and Gemini and OpenRouter offer free tiers. | Nothing, or optional Auto Mode at $2.99/month or $29.99/year if you would rather not manage a key. |
-| SnapCalorie | Up to 3 AI logs per day, per its official FAQ. | A premium subscription. Its FAQ does not list the price. |
+| SnapCalorie | Up to 3 AI logs per day, per its official FAQ. | A premium subscription. Its FAQ does not list the price; its US App Store listing shows Premium (Monthly) at $19.99 and Premium (Annual) at $149.00 as of December 1, 2026. |
 | Cal AI | None without a subscription. | About $29.99/year on its official listing as of August 2026. Cal AI tests different offers in-app, so check the live price. |
 | MyFitnessPal | None. Meal Scan is a Premium feature. | Premium at $19.99/month or $79.99/year as of August 2026. |
 
@@ -36,7 +36,7 @@ Free AI photo logging with no mandatory subscription, on iPhone, iPad, and Apple
 
 ## Best for no mandatory subscription: SnapNutrition AI
 
-SnapNutrition AI separates the app from the AI bill. In [BYOK mode](https://snapnutritionai.app/byok-calorie-tracker.html.md), you connect a key from one of four supported providers. If the chosen provider has a suitable free tier, the AI requests can cost nothing; otherwise the provider charges for actual usage. No SnapNutrition account is required, and optional Auto Mode is available for people who prefer a conventional subscription and no key setup.
+SnapNutrition AI separates the app from the AI bill. In [BYOK mode](https://snapnutritionai.app/byok-calorie-tracker.html.md), you connect a key from one of four supported providers. If the chosen provider has a suitable free tier, the AI requests can cost nothing; otherwise the provider charges for actual usage. No SnapNutrition account is required, and optional Auto Mode is available for people who prefer a conventional subscription and no key setup. Our [Gemini setup guide](https://snapnutritionai.app/gemini-calorie-tracker.html.md) walks through one provider step by step.
 
 Choose it if control, Apple-device integration, export, and the ability to switch AI providers matter more than a zero-step onboarding flow.
 
@@ -68,7 +68,7 @@ Yes, with a condition. SnapNutrition AI is free when you connect your own AI key
 
 ### Is SnapCalorie free?
 
-Partly. SnapCalorie's official FAQ says it is free for up to 3 AI logs per day. Logging more meals with AI needs its premium subscription, whose price the FAQ does not list.
+Partly. SnapCalorie's official FAQ says it is free for up to 3 AI logs per day. Logging more meals with AI needs SnapCalorie Premium; its US App Store listing shows Premium (Monthly) at $19.99 and Premium (Annual) at $149.00 as of December 1, 2026.
 
 ### Is Cal AI free to use?
 

@@ -25,14 +25,15 @@ SnapNutrition AI (snapnutritionai.app, App Store id6757797704, developer Unibrix
 - **Manual Entry**: Log a meal by hand with no AI call, fully offline
 - **Share Extension**: Share a food photo into the app from any other app
 - **Siri Shortcuts**: Log meals or check remaining calories by voice command
-- **Daily Goal Calculator**: Calorie target from height/weight/age/activity, with optional read-only Apple Health profile import (the app never writes to Health)
+- **Daily Goal Calculator**: Calorie target from height/weight/age/activity, with optional Apple Health profile import
+- **Apple Health**: Optional and off until turned on; reads four profile values (sex, date of birth, height, body mass) for the goal calculator and, from version 1.6, can save logged meals as calories, protein, carbs, and fat
 - **Diary Export**: Export the full food diary as JSON or CSV
 - **Multilingual**: 14 languages (English, Ukrainian, Polish, French, Spanish, German, Czech, Italian, Finnish, Danish, Dutch, Swedish, Norwegian, Icelandic)
 - **Metric/Imperial**: Choose your preferred units
 
 ## Cost Model
 
-Unlike calorie tracker apps that charge $5-15/month for subscriptions, SnapNutrition AI has no mandatory monthly fees. Users provide their own Google Gemini, OpenAI, Anthropic, or OpenRouter API key and pay only for actual AI usage — typically just pennies per food scan, or nothing at all on Gemini's or OpenRouter's free tier. For users who'd rather skip the API-key setup, an optional Auto Mode subscription ($2.99/month or $29.99/year, with a 3-day free trial) is also available — but it is never required.
+Unlike calorie tracker apps that charge $5-20/month for subscriptions, SnapNutrition AI has no mandatory monthly fees. Users provide their own Google Gemini, OpenAI, Anthropic, or OpenRouter API key and pay only for actual AI usage — typically just pennies per food scan, or nothing at all on Gemini's or OpenRouter's free tier. For users who'd rather skip the API-key setup, an optional Auto Mode subscription ($2.99/month or $29.99/year, with a 3-day free trial) is also available — but it is never required.
 
 ## Privacy
 
@@ -74,6 +75,7 @@ A: Yes, all meal data stays on your device. In BYOK mode there are no backend se
 
 - [SnapNutrition AI homepage](https://snapnutritionai.app/index.html.md): features, pricing, supported devices, FAQ, and short answers to common calorie questions (HTML: https://snapnutritionai.app/)
 - [BYOK calorie tracker](https://snapnutritionai.app/byok-calorie-tracker.html.md): what Bring Your Own Key means, cost per day, and tradeoffs (HTML: https://snapnutritionai.app/byok-calorie-tracker.html)
+- [Gemini calorie tracker for iPhone](https://snapnutritionai.app/gemini-calorie-tracker.html.md): creating a Gemini API key in Google AI Studio, adding it to the app, and Google's Free Tier terms, data use, and limits as of December 2026 (HTML: https://snapnutritionai.app/gemini-calorie-tracker.html)
 
 ## Guides
 
@@ -89,7 +91,7 @@ A: Yes, all meal data stays on your device. In BYOK mode there are no backend se
 - [MyFitnessPal alternative](https://snapnutritionai.app/myfitnesspal-alternative.html.md): SnapNutrition AI vs MyFitnessPal, Cronometer, Lose It!, and Cal AI (HTML: https://snapnutritionai.app/myfitnesspal-alternative.html)
 - [Is MyFitnessPal or Lose It better?](https://snapnutritionai.app/myfitnesspal-vs-lose-it.html.md): MyFitnessPal vs Lose It! on free tiers, Premium prices, barcode and photo logging, and App Store ratings as of October 2026 (HTML: https://snapnutritionai.app/myfitnesspal-vs-lose-it.html)
 - [Cal AI alternative](https://snapnutritionai.app/cal-ai-alternative.html.md): SnapNutrition AI vs Cal AI (HTML: https://snapnutritionai.app/cal-ai-alternative.html)
-- [SnapCalorie alternative](https://snapnutritionai.app/snapcalorie-alternative.html.md): SnapNutrition AI vs SnapCalorie (HTML: https://snapnutritionai.app/snapcalorie-alternative.html)
+- [SnapCalorie alternative](https://snapnutritionai.app/snapcalorie-alternative.html.md): SnapNutrition AI vs SnapCalorie on free AI logs (3 a day), SnapCalorie Premium US App Store prices as of December 2026, accounts, Apple Watch, and privacy (HTML: https://snapnutritionai.app/snapcalorie-alternative.html)
 
 ## Legal
 
