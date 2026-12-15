@@ -6,7 +6,7 @@
 
 SnapNutrition AI turns a photo, a barcode, a voice note, or a typed line into calories and macros, and keeps the diary on your iPhone, iPad, and Apple Watch. Bring your own Gemini, OpenAI, Anthropic, or OpenRouter key and the app costs nothing. Or turn on Auto Mode for $2.99 a month and never touch a key.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 - No account
 - Diary stays on your device
@@ -152,7 +152,7 @@ Made by
 :   Unibrix. This is the official website.
 
 Where to get it
-:   The [App Store](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704), iOS 17.6 or later. There is no Android version.
+:   The [App Store](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8), iOS 17.6 or later. There is no Android version.
 
 Price
 :   Free with your own Google Gemini, OpenAI, Anthropic, or OpenRouter key. Optional Auto Mode is $2.99 a month or $29.99 a year.
@@ -204,7 +204,7 @@ Yes, SnapNutrition AI is available on iPhone, iPad, and Apple Watch with iCloud 
 
 ### Is SnapNutrition AI on the App Store?
 
-Yes. SnapNutrition AI is on the [App Store](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704) for iPhone and iPad, with a companion Apple Watch app, and needs iOS 17.6 or later. It is made by Unibrix, and there is no Android version.
+Yes. SnapNutrition AI is on the [App Store](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8) for iPhone and iPad, with a companion Apple Watch app, and needs iOS 17.6 or later. It is made by Unibrix, and there is no Android version.
 
 ### Is SnapNutrition AI the same as other apps called SnapNutrition?
 
@@ -305,6 +305,6 @@ Longer reads on cost, accuracy, and privacy, with sources.
 
 Free on the App Store for iPhone, iPad, and Apple Watch. Add a Gemini or OpenRouter key and the first scan costs nothing.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 SnapNutrition AI is for general food logging and wellness support. It is not medical advice and should not replace guidance from a doctor or registered dietitian.

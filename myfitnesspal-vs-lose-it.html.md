@@ -119,7 +119,7 @@ Not according to its own App Store description on October 18, 2026, which lists 
 
 Want photo and barcode logging with no subscription and no account? [SnapNutrition AI](https://snapnutritionai.app/) runs on your own provider key or an optional subscription.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

@@ -92,11 +92,11 @@ Any photo estimate is an approximation, typically within about 10–30% dependin
 - [Cal AI US App Store listing](https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616)
 - [Cal AI Privacy Notice](https://www.calai.app/privacy)
 - [Cal AI Terms of Service](https://www.calai.app/tos)
-- [SnapNutrition AI App Store listing](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+- [SnapNutrition AI App Store listing](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 Want photo calorie tracking without making a subscription the only path? Try SnapNutrition AI with BYOK or optional Auto Mode.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

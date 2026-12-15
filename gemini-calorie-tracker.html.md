@@ -12,7 +12,7 @@ Last updated: December 1, 2026
 
 ## What you need
 
-- An iPhone or iPad with [SnapNutrition AI](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704) installed.
+- An iPhone or iPad with [SnapNutrition AI](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8) installed.
 - A Google account. Google's terms say: "You must be 18 years of age or older to use the APIs."
 - About five minutes. Google's billing page says "New accounts begin on the Free Tier"; a payment method is part of upgrading to the Paid Tier.
 
@@ -107,7 +107,7 @@ AI scans fail until the quota resets; Google says requests-per-day quotas reset 
 
 Have a Gemini key ready? Download SnapNutrition AI and add it in Settings.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

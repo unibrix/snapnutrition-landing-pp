@@ -86,12 +86,12 @@ SnapCalorie's US App Store listing shows SnapCalorie Premium (Monthly) at $19.99
 - [SnapCalorie official FAQ](https://www.snapcalorie.com/faq.html)
 - [SnapCalorie US App Store listing](https://apps.apple.com/us/app/snapcalorie-ai-calorie-counter/id1574239307)
 - [SnapCalorie privacy policy](https://www.snapcalorie.com/privacy.html)
-- [SnapNutrition AI App Store listing](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+- [SnapNutrition AI App Store listing](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 - [SnapNutrition AI Privacy Policy](https://snapnutritionai.app/privacy.html.md)
 
 Want provider choice, Apple Watch support, and no mandatory app subscription? Try SnapNutrition AI.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

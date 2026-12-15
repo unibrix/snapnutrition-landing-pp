@@ -119,7 +119,7 @@ No. A day with no logged meal is treated as a gap and skipped, not counted as a 
 ## Sources
 
 - [Mifflin MD, St Jeor ST, et al. “A new predictive equation for resting energy expenditure in healthy individuals.” Am J Clin Nutr, 1990](https://pubmed.ncbi.nlm.nih.gov/2305711/)
-- [SnapNutrition AI App Store listing](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704) — requires iOS 17.6+ / watchOS 10.0+
+- [SnapNutrition AI App Store listing](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8) — requires iOS 17.6+ / watchOS 10.0+
 - [Thames Q, Karpur A, Norris W, et al. “Nutrition5k: Towards Automatic Nutritional Understanding of Generic Food.” CVPR, 2021](https://openaccess.thecvf.com/content/CVPR2021/html/Thames_Nutrition5k_Towards_Automatic_Nutritional_Understanding_of_Generic_Food_CVPR_2021_paper.html) — 26.1% calorie error from a single photo
 - [Charles O, Hengist A, et al. Photo-based calorie tracking apps tested on 102 meals. NUTRITION 2026](https://www.newswise.com/articles/photo-based-calorie-tracking-apps-may-underestimate-energy-in-meals) — four popular apps undercounted meals by about a third
 - [How accurate are AI calorie counters?](https://snapnutritionai.app/ai-calorie-counter-accuracy.html.md) — what these tests mean for everyday logging
@@ -127,7 +127,7 @@ No. A day with no logged meal is treated as a gap and skipped, not counted as a 
 
 Want a goal line, a rolling average, and an honest denominator on your own log? [SnapNutrition AI](https://snapnutritionai.app/) runs on your own provider key or an optional subscription.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

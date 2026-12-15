@@ -32,7 +32,7 @@ This guide is published by the team behind SnapNutrition AI, so it is not an ind
 
 Free AI photo logging with no mandatory subscription, on iPhone, iPad, and Apple Watch.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Best for no mandatory subscription: SnapNutrition AI
 
@@ -80,14 +80,14 @@ No. MyFitnessPal's free tier covers manual logging and its food database. Its he
 
 ## Sources
 
-- [SnapNutrition AI App Store listing](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+- [SnapNutrition AI App Store listing](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 - [SnapCalorie official FAQ](https://www.snapcalorie.com/faq.html) and [App Store listing](https://apps.apple.com/us/app/snapcalorie-ai-calorie-counter/id1574239307)
 - [Cal AI App Store listing](https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616)
 - [MyFitnessPal plan comparison](https://support.myfitnesspal.com/hc/en-us/articles/34889191368077-What-s-the-difference-between-Free-Premium-and-Premium) and [Meal Scan FAQ](https://support.myfitnesspal.com/hc/en-us/articles/360045761612-Meal-Scan-FAQ)
 
 Want AI food tracking without a mandatory app subscription? Try SnapNutrition AI with your own provider key or optional Auto Mode.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

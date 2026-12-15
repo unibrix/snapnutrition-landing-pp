@@ -123,7 +123,7 @@ Usually because the real intake is higher than the logged 1,200. In a 1992 New E
 
 Want a goal built from your own numbers, editable scans, and a 7-day average to read them against? [SnapNutrition AI](https://snapnutritionai.app/) runs on your own provider key or an optional subscription.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

@@ -97,7 +97,7 @@ In BYOK mode, no — photos go directly from your device to your chosen AI provi
 
 Ready to use your own Gemini, OpenAI, Anthropic, or OpenRouter key? Download SnapNutrition AI and connect it in Settings.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 

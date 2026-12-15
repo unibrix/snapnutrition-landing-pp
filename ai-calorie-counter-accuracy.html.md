@@ -76,7 +76,7 @@ Not inherently — careful manual entry with a food scale beats any photo estima
 
 Want fast AI estimates that you can review and correct? SnapNutrition AI lets you scan a meal from a photo and edit portions before saving.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Sources
 

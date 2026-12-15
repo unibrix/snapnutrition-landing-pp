@@ -78,11 +78,11 @@ A much larger crowd-sourced food database (20M+ foods), exercise tracking, recip
 - [Cronometer pricing](https://cronometer.com/pricing/)
 - [Lose It! Premium](https://www.loseit.com/premium/)
 - [Cal AI App Store listing](https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616)
-- [SnapNutrition AI App Store listing](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+- [SnapNutrition AI App Store listing](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 Prefer fast AI logging, no SnapNutrition account, and an exportable local diary? Try SnapNutrition AI on iPhone, iPad, and Apple Watch.
 
-[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/us/app/snapnutrition-ai/id6757797704)
+[![Download SnapNutrition AI on the App Store](https://snapnutritionai.app/images/download-on-the-app-store.svg?v=2)](https://apps.apple.com/app/apple-store/id6757797704?pt=127600824&ct=website&mt=8)
 
 ## Related reading
 
